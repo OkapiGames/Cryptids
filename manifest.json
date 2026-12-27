@@ -1,0 +1,15 @@
+{
+  "name": "Okapi vs Cryptids",
+  "short_name": "vs Cryptids",
+  "description": "Questa volta è personale.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0807",
+  "theme_color": "#0b0807",
+  "icons": [
+    {"src": "icona.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icona.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
